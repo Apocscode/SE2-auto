@@ -33,3 +33,11 @@
 
 This log records completed work separately from plans. Local diagnostics and
 machine-specific installation logs are excluded from Git.
+
+## 2026-12-29 - Workshop preparation
+
+- Added an internal listing draft and release checklist.
+- Defined clean-install, save/load, network safety, performance and compatibility
+  gates, with explicit disclosure of any plugin dependency.
+- Recorded the official Mod HUB publication route and approval requirement.
+- No Workshop item, release tag or gameplay package was created or published.

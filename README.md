@@ -48,6 +48,13 @@ Game assemblies, assets, runtime logs and local machine reports are not uploaded
 See [asset workflow](docs/ASSETS.md), [compatibility research](docs/COMPATIBILITY.md)
 and [progress](docs/PROGRESS.md). Local installation and probe logs go in `logs`.
 
+## Steam Workshop release
+
+Release preparation is tracked in [the Workshop checklist](docs/WORKSHOP.md),
+with a [listing draft](docs/WORKSHOP-LISTING.md). Publish through the official
+VRAGE3 Mod HUB only after gameplay validation and explicit release approval.
+No Workshop item has been created or uploaded.
+
 ## Performance and safety
 
 - One shared service per managed network, with cached discovery and bounded work.
