@@ -1,5 +1,22 @@
 # Asset workflow
 
+## Verified local SDK
+
+Installed at `G:\SteamLibrary\steamapps\common\Space Engineers 2 - Mod SDK`.
+Steam reports the installation complete. The Mod HUB and Editor executables
+both report version 4.1.1.97, matching the installed game's executable.
+
+- Launch `Editor\VRAGE3.ModHUB.exe` through Steam Tools.
+- Example source assets are in `ExampleMod1`.
+- The vanilla project is `GameData\Vanilla\Vanilla.vrgproj`.
+- The supplied Blender materials are in
+  `BlenderMaterialLibrary\SE2Decal&Material.zip`.
+
+The material library has not yet been registered in Blender. Editor launch,
+content-project creation and export/import validation remain to be tested.
+
+## Creating assets
+
 1. Install Space Engineers 2 - Mod SDK from Steam's Tools library.
 2. Create a mod in VRAGE3 Mod HUB and open the Mod Editor.
 3. Inspect vanilla LCD, cargo and control-block prefabs. Use partial copies to

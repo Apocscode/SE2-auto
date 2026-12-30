@@ -25,7 +25,7 @@
 
 ## Next milestones
 
-1. Complete the Mod SDK download and asset export/import validation.
+1. Create the SDK content project and validate asset export/import.
 2. Confirm ordinary mod scripting access to inventory and LCD components.
 3. Create a read-only connected-inventory display in a test world.
 4. Add resource and production telemetry.
@@ -41,3 +41,12 @@ machine-specific installation logs are excluded from Git.
   gates, with explicit disclosure of any plugin dependency.
 - Recorded the official Mod HUB publication route and approval requirement.
 - No Workshop item, release tag or gameplay package was created or published.
+
+## 2026-12-29 - SDK installation verified
+
+- Steam reports the Mod SDK installation complete on G drive (build 27325455).
+- Mod HUB and Editor executables report version 4.1.1.97, matching the game.
+- Confirmed example source assets, vanilla project and Blender material archive.
+- Added verified SDK paths to the asset workflow.
+- Content-project creation, material-library registration and gameplay testing
+  remain pending. Matching versions alone do not prove mod compatibility.
