@@ -19,7 +19,9 @@
 - API probe invalid-argument and missing-game checks passed with explicit failure
   exit codes and no success report.
 - Public GitHub repository created: https://github.com/Apocscode/SE2-auto
-  Initial scaffold publication follows this setup entry.
+- Initial scaffold committed and pushed; remote README and public visibility
+  verified. GitHub build workflow started.
+- Asset installation helper syntax check passed.
 
 ## Next milestones
 
