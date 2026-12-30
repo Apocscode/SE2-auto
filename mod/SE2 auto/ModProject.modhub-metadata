@@ -1,0 +1,27 @@
+{
+  "$Bundles": {
+    "System.Runtime": "1.0.0.0",
+    "VRage": "4.1.1.97"
+  },
+  "$Type": "VRage:Keen.VRage.ModHUB.Models.ModProject",
+  "$Value": {
+    "Id": {
+      "Id": "00000000-0000-0000-0000-000000000000",
+      "ServiceName": ""
+    },
+    "ProjectID": {
+      "Guid": "00000000-0000-0000-0000-000000000000",
+      "ModId": null,
+      "ServiceId": null
+    },
+    "Version": "0.0",
+    "BaseMetadata": null,
+    "Name": "SE2 auto",
+    "Summary": "Development prototype: read-only conveyor-network inventory display. Not ready for gameplay release.",
+    "Tags": [
+      "UGCModTypeTag",
+      "ModTagBlock"
+    ],
+    "ProjectFile": "SE2 auto.vrgproj"
+  }
+}

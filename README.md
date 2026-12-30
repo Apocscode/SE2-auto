@@ -17,7 +17,7 @@ Docked ships require explicit permission before their inventory is managed.
 
 ## Current status
 
-This is a development scaffold, **not an installable gameplay mod**.
+This is a development prototype, **not an installable gameplay mod**.
 The installed game reports version 4.1.1.97 and targets .NET 9.
 Bundled documentation contains inventory transfer, conveyor reachability,
 resource statistics, production queue and LCD components. Their presence does
@@ -26,6 +26,14 @@ not establish script whitelist access or compatibility.
 The first milestone is a read-only inventory/LCD prototype. A plugin is an
 option only if ordinary mod scripting cannot provide the required access.
 No loader, plugin or launch-option modifications are made by this project.
+
+The official Mod HUB created the content project in `mod\SE2 auto`, and the
+Editor successfully loaded it. The native LCD partial copy has its own asset
+identity. It is not yet a separately configured G-menu block.
+
+`src\ReadOnlyPrototype` compiles inventory reading and LCD text updates against
+the installed engine. It has no runtime registration or scheduler yet; public
+API compilation is not proof of mod-script eligibility or gameplay operation.
 
 ## Development tools
 
@@ -44,6 +52,19 @@ dotnet run --project .\tools\ApiProbe -- --game-directory "R:\SteamLibrary\steam
 The probe reads assembly metadata without executing game code. It reports
 candidate types and public methods; it does **not** test mod whitelist access.
 Game assemblies, assets, runtime logs and local machine reports are not uploaded.
+
+### Build the read-only API prototype
+
+Use your own matching game installation:
+
+```powershell
+& 'C:\Program Files\dotnet\dotnet.exe' build `
+  '.\src\ReadOnlyPrototype\ReadOnlyPrototype.csproj' --configuration Release `
+  '-p:SE2GameDirectory=R:\SteamLibrary\steamapps\common\SpaceEngineers2\Game2'
+```
+
+This build does not install or run the mod. Game DLLs are not redistributed,
+and GitHub CI only builds the metadata probe.
 
 See [asset workflow](docs/ASSETS.md), [compatibility research](docs/COMPATIBILITY.md)
 and [progress](docs/PROGRESS.md). Local installation and probe logs go in `logs`.

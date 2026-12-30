@@ -15,6 +15,19 @@ Engine metadata is not a supported ModAPI guarantee. Next checks are scripting
 whitelist eligibility, lifecycle registration, thread/authority requirements,
 LCD update replication and safe production queue mutation.
 
+## Current prototype limits
+
+The first read-only helper compiles against the installed 4.1.1.97 game
+assemblies. Compilation confirms signatures, not whitelist permission or runtime
+support. It deliberately has no registration until the supported loading path is
+verified. No inventory or production mutators are used. LCD writes still need
+an appropriate simulation context and multiplayer testing.
+
+Inventory totals use inbound reachability for a selected item, including its
+conveyor filter, and a caller-provided permission set. They are not a complete
+all-items network census. The 256-inventory limit bounds counted inventories,
+not graph traversal time; scheduling and performance remain unverified.
+
 ## Related SE2 Workshop items
 
 - [HaxInventory](https://steamcommunity.com/sharedfiles/filedetails/?id=3859904996):

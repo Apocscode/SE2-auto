@@ -16,3 +16,7 @@ local/
 *.zip
 *.7z
 *.log
+mod/**/Content/
+mod/**/Content.tmp/
+mod/**/.hashescache
+mod/**/.referencescache

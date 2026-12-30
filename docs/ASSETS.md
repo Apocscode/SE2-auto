@@ -12,13 +12,14 @@ both report version 4.1.1.97, matching the installed game's executable.
 - The supplied Blender materials are in
   `BlenderMaterialLibrary\SE2Decal&Material.zip`.
 
-The material library has not yet been registered in Blender. Editor launch,
-content-project creation and export/import validation remain to be tested.
+The material library has not yet been registered in Blender. Mod HUB created
+the project in `mod\SE2 auto`, and the Editor opened it successfully.
+Export/import validation remains to be tested.
 
 ## Creating assets
 
 1. Install Space Engineers 2 - Mod SDK from Steam's Tools library.
-2. Create a mod in VRAGE3 Mod HUB and open the Mod Editor.
+2. Open the existing mod in VRAGE3 Mod HUB and the Mod Editor.
 3. Inspect vanilla LCD, cargo and control-block prefabs. Use partial copies to
    preserve suitable components and material references without changing vanilla.
 4. Model original housings in Blender using Keen's VRAGE Tools. Match the game
@@ -31,6 +32,11 @@ content-project creation and export/import validation remain to be tested.
 Prefer a coordinated wall display, desk console, computer and labelled-cargo
 family. Keep materials restrained, bevels readable and indicators functional.
 Use the existing LCD rendering components before designing a new renderer.
+
+The first native LCD partial copy, `SE2AutoNetworkDisplay150.partialdef`, was
+created in the Editor with related client/server definitions. Its metadata has
+no processing problems. This verifies the partial-copy workflow only; distinct
+block/G-menu configuration and a Blender export/import round trip remain pending.
 
 Blender 5.3.1 is installed locally. VRAGE Tools 0.3.1's release notes state it was
 tested through Blender 5.0. The user confirmed GUI enablement on 5.3.1; a full
